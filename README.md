@@ -20,3 +20,7 @@ python3 ~/.codex/skills/session-handoff/handoff.py get "topic words"
 See [SKILL.md](SKILL.md) for all commands and the write-safety rules.
 
 Requires Python 3.9+ on macOS or Linux. The tool uses only the Python standard library.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
